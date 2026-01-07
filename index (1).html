@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+    <meta charset="UTF-8">
+    <title>Magia del Natale</title>
+
+    <style>
+        body {
+            margin: 0;
+            font-family: 'Segoe UI', sans-serif;
+            background: linear-gradient(to bottom, #0b3d2e, #145a32);
+            color: #ffffff;
+            text-align: center;
+        }
+
+        header {
+            padding: 60px 20px;
+            background-image: url('https://images.unsplash.com/photo-1543589077-47d81606c1bf');
+            background-size: cover;
+            background-position: center;
+            box-shadow: inset 0 0 0 1000px rgba(0,0,0,0.5);
+        }
+
+        header h1 {
+            font-size: 3.5em;
+            margin-bottom: 10px;
+            color: #ffd700;
+        }
+
+        header p {
+            font-size: 1.3em;
+        }
+
+        section {
+            padding: 50px 20px;
+        }
+
+        .card-container {
+            display: flex;
+            justify-content: center;
+            gap: 30px;
+            flex-wrap: wrap;
+        }
+
+        .card {
+            background-color: rgba(255,255,255,0.1);
+            border-radius: 15px;
+            padding: 25px;
+            width: 280px;
+            box-shadow: 0 10px 20px rgba(0,0,0,0.3);
+            transition: transform 0.3s, background 0.3s;
+        }
+
+        .card:hover {
+            transform: translateY(-10px);
+            background-color: rgba(255,255,255,0.2);
+        }
+
+        .card h3 {
+            color: #ffd700;
+            margin-bottom: 15px;
+        }
+
+        footer {
+            background-color: #0b3d2e;
+            padding: 20px;
+            font-size: 0.9em;
+        }
+
+        .snow {
+            font-size: 2em;
+            animation: snow 3s infinite linear;
+        }
+
+        @keyframes snow {
+            0% { opacity: 0.2; }
+            50% { opacity: 1; }
+            100% { opacity: 0.2; }
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h1>🎄 Magia del Natale 🎄</h1>
+        <p>Un momento speciale fatto di luce, amore e calore</p>
+    </header>
+
+    <section>
+        <h2 class="snow">❄️ Lo Spirito Natalizio ❄️</h2>
+        <p>Il Natale è il periodo dell'anno in cui i cuori si scaldano e la magia prende vita.</p>
+    </section>
+
+    <section class="card-container">
+        <div class="card">
+            <h3>🎁 Regali</h3>
+            <p>Condividere un dono è un gesto d'amore che illumina il Natale.</p>
+        </div>
+
+        <div class="card">
+            <h3>🎅 Famiglia</h3>
+            <p>Il vero significato del Natale è stare insieme alle persone che amiamo.</p>
+        </div>
+
+        <div class="card">
+            <h3>✨ Luci</h3>
+            <p>Le luci natalizie rendono ogni strada più calda e accogliente.</p>
+        </div>
+    </section>
+
+    <footer>
+        <p>© 2026 - Sito di Natale | Creato con ❤️</p>
+    </footer>
+
+</body>
+</html>
